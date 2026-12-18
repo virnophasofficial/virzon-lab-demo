@@ -1,0 +1,16 @@
+[project]
+name = "virzon-lab"
+version = "0.1.0"
+description = "Demo aplikasi Android Python pertama dari Virzon Lab"
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "flet==0.86.0",
+]
+
+[tool.flet]
+product = "Virzon Lab"
+org = "com.virzon"
+
+[tool.flet.app]
+path = "src"
