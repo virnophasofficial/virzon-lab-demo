@@ -51,11 +51,10 @@ def main(page: ft.Page):
                         size=15,
                     ),
                     ft.Container(height=8),
-                    ft.ElevatedButton(
-                        "JALANKAN TES PYTHON",
-                        icon=ft.Icons.PLAY_ARROW,
-                        on_click=run_python_test,
-                    ),
+                    ft.Button(
+    content=ft.Text("JALANKAN TES PYTHON"),
+    on_click=run_test
+),
                     ft.Container(
                         content=result,
                         padding=16,
